@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://mirhaandco.com"><img src="https://img.shields.io/badge/Founder-Mirha_%26_Co-8B5CF6?style=for-the-badge&logoColor=white" alt="Mirha & Co" /></a>
+  <a href="https://www.trinity9.online"><img src="https://img.shields.io/badge/Live-TRINITY9-C8102E?style=for-the-badge&logoColor=white" alt="TRINITY9" /></a>
   <a href="https://vyrm.space"><img src="https://img.shields.io/badge/Writing-vyrm.space-3B82F6?style=for-the-badge&logoColor=white" alt="Vyrm" /></a>
   <a href="https://github.com/habibixyz"><img src="https://img.shields.io/badge/GitHub-habibixyz-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
@@ -86,14 +87,14 @@ Web3:         Solana, Web3.js, EVM, Smart Contracts, Prediction Markets
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">Trinity World News</h3>
-      <p align="center"><b><a href="https://github.com/habibixyz/trinity-news">github.com/habibixyz/trinity-news</a></b></p>
-      <p>Real-time AI-powered global news intelligence cockpit featuring 3D globe visualization, real-time market feeds, live radio audio streams, and automated AI synthesis.</p>
+      <h3 align="center">TRINITY9</h3>
+      <p align="center"><b><a href="https://www.trinity9.online">trinity9.online</a></b> · <a href="https://github.com/habibixyz/trinity-news">GitHub</a></p>
+      <p>Autonomous AI news &amp; financial intelligence platform across 22 global desks—featuring 6-hourly Gemini synthesis, interactive candlestick charts, CoinMarketCap-style token screener, and real-time market telemetry.</p>
       <p>
-        <img src="https://img.shields.io/badge/Three.js-black?style=flat-square&logo=three.js" />
-        <img src="https://img.shields.io/badge/AI_Copilot-indigo?style=flat-square" />
-        <img src="https://img.shields.io/badge/Real--Time-10B981?style=flat-square" />
-        <img src="https://img.shields.io/badge/Audio_Engine-F59E0B?style=flat-square" />
+        <img src="https://img.shields.io/badge/Gemini_AI-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+        <img src="https://img.shields.io/badge/Pro_Charts-10B981?style=flat-square" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
       </p>
     </td>
   </tr>
