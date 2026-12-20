@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://www.trinity9.online/"><img alt="TRINITY9 — trinity9.online" src="./assets/proj-trinity9-dark.svg" width="100%" /></a><br />
   <a href="https://www.mirhaandco.com/"><img alt="Mirha & Co — mirhaandco.com" src="./assets/proj-mirha-dark.svg" width="100%" /></a><br />
-  <a href="https://github.com/habibixyz/Pact-Protocol"><img alt="Pact Protocol — GitHub" src="./assets/proj-pact-dark.svg" width="100%" /></a><br />
+  <a href="https://www.vyrm.space/"><img alt="Absconded Book — vyrm.space" src="./assets/proj-absconded-dark.svg" width="100%" /></a><br />
   <a href="https://solchat.fun/"><img alt="Solchat — solchat.fun" src="./assets/proj-solchat-dark.svg" width="100%" /></a><br />
   <a href="https://goalrush.fun/"><img alt="GoalRush — goalrush.fun" src="./assets/proj-goalrush-dark.svg" width="100%" /></a>
 </p>

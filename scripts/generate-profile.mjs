@@ -249,7 +249,7 @@ function renderOverviewSvg(stats) {
 
   <line x1="34" y1="296" x2="529" y2="296" stroke="${T.divider}"/>
   <text x="34" y="324" fill="${T.ink}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Also built &amp; open source</text>
-  <text x="34" y="343" fill="${T.muted}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">vyrm.space (Absconded book) · barakah-ai-agent (Dubai AI) · One-Pixel-Bridge · zec-whisper</text>
+  <text x="34" y="343" fill="${T.muted}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Pact-Protocol · barakah-ai-agent (Dubai AI) · One-Pixel-Bridge · zec-whisper</text>
 
   <!-- Right Sidebar Bento -->
   <rect x="562" y="22" width="294" height="321" rx="12" fill="${T.cardBg}" stroke="${T.cardBorder}" stroke-width="1"/>
@@ -350,9 +350,9 @@ function renderStackSvg() {
 }
 
 const PROJECTS = [
-  { file: 'proj-trinity9-dark.svg', badge: 'T9', name: 'TRINITY9', domain: 'trinity9.online · Markets, Quant & Wealth', stack: 'Markets · Quant', tag: 'LIVE', spark: [14, 19, 24, 30, 38, 49, 64] },
+  { file: 'proj-trinity9-dark.svg', badge: 'T9', name: 'TRINITY9', domain: 'trinity9.online · Markets, Quant & AI Agents', stack: 'AI · Quant · Live', tag: 'LIVE', spark: [14, 19, 24, 30, 38, 49, 64] },
   { file: 'proj-mirha-dark.svg', badge: 'MC', name: 'Mirha & Co', domain: 'mirhaandco.com · AI Beauty & Wellness', stack: 'Next.js · AI', tag: 'LIVE', spark: [18, 21, 25, 29, 34, 41, 48] },
-  { file: 'proj-pact-dark.svg', badge: 'PP', name: 'Pact Protocol', domain: 'Pact-Protocol · AI Agent Escrow & SLA', stack: 'TypeScript', tag: 'OPEN', spark: [10, 14, 16, 22, 24, 29, 34] },
+  { file: 'proj-absconded-dark.svg', badge: 'AB', name: 'Absconded', domain: 'vyrm.space · Digital Book by Tanvir Khan', stack: 'Book · JS', tag: 'LIVE', spark: [12, 16, 20, 25, 30, 36, 44] },
   { file: 'proj-solchat-dark.svg', badge: 'SC', name: 'Solchat', domain: 'solchat.fun · Solana Realtime Chat', stack: 'Solana · Web3', tag: 'LIVE', spark: [12, 16, 21, 22, 28, 31, 36] },
   { file: 'proj-goalrush-dark.svg', badge: 'GR', name: 'GoalRush', domain: 'goalrush.fun · X Layer Prediction Game', stack: 'React · Web3', tag: 'LIVE', spark: [11, 13, 18, 20, 23, 27, 31] },
 ];
