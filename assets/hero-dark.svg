@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190" role="img" aria-label="Tanvir Khan - AI-Native Full-Stack Engineer">
+  <defs>
+    <linearGradient id="sunGrad-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.15"/>
+    </linearGradient>
+    <clipPath id="heroClip-dark">
+      <rect width="880" height="190" rx="14"/>
+    </clipPath>
+  </defs>
+  <rect width="880" height="190" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <g clip-path="url(#heroClip-dark)">
+    <!-- Minimal wave horizon & sun -->
+    <circle cx="715" cy="94" r="34" fill="url(#sunGrad-dark)" opacity="0.9"/>
+    <path d="M635,34 Q641,28 647,34 M655,28 Q660,23 665,28" fill="none" stroke="#8b949e" stroke-width="1.4" stroke-linecap="round" opacity="0.65"/>
+    <path d="M510,121.0 C600,91.0 710,117.6 880,99.0" fill="none" stroke="#3b82f6" stroke-opacity="0.58" stroke-width="1.25"/>
+    <path d="M510,126.2 C600,93.6 710,125.1 880,105.6" fill="none" stroke="#1d4ed8" stroke-opacity="0.55" stroke-width="1.25"/>
+    <path d="M510,131.4 C600,96.7 710,132.2 880,112.2" fill="none" stroke="#3b82f6" stroke-opacity="0.53" stroke-width="1.25"/>
+    <path d="M510,136.6 C600,100.7 710,138.5 880,118.8" fill="none" stroke="#1d4ed8" stroke-opacity="0.51" stroke-width="1.25"/>
+    <path d="M510,141.8 C600,106.0 710,143.7 880,125.4" fill="none" stroke="#3b82f6" stroke-opacity="0.48" stroke-width="1.25"/>
+    <path d="M510,147.0 C600,112.3 710,147.8 880,132.0" fill="none" stroke="#1d4ed8" stroke-opacity="0.46" stroke-width="1.25"/>
+    <path d="M510,152.2 C600,119.6 710,151.1 880,138.6" fill="none" stroke="#3b82f6" stroke-opacity="0.43" stroke-width="1.25"/>
+    <path d="M510,157.4 C600,127.5 710,154.0 880,145.2" fill="none" stroke="#1d4ed8" stroke-opacity="0.41" stroke-width="1.25"/>
+    <path d="M510,162.6 C600,135.3 710,156.8 880,151.8" fill="none" stroke="#3b82f6" stroke-opacity="0.38" stroke-width="1.25"/>
+    <path d="M510,167.8 C600,142.5 710,160.1 880,158.4" fill="none" stroke="#1d4ed8" stroke-opacity="0.35" stroke-width="1.25"/>
+    <path d="M510,173.0 C600,148.9 710,164.3 880,165.0" fill="none" stroke="#3b82f6" stroke-opacity="0.33" stroke-width="1.25"/>
+    <path d="M510,178.2 C600,154.0 710,169.6 880,171.6" fill="none" stroke="#1d4ed8" stroke-opacity="0.30" stroke-width="1.25"/>
+    <path d="M510,183.4 C600,158.0 710,175.8 880,178.2" fill="none" stroke="#3b82f6" stroke-opacity="0.28" stroke-width="1.25"/>
+    <path d="M510,188.6 C600,161.1 710,182.9 880,184.8" fill="none" stroke="#1d4ed8" stroke-opacity="0.26" stroke-width="1.25"/>
+    <path d="M510,193.8 C600,163.7 710,190.5 880,191.4" fill="none" stroke="#3b82f6" stroke-opacity="0.23" stroke-width="1.25"/>
+    <path d="M510,199.0 C600,166.3 710,198.0 880,198.0" fill="none" stroke="#1d4ed8" stroke-opacity="0.20" stroke-width="1.25"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="34" y="64" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1">Tanvir <tspan font-family="Georgia, 'Times New Roman', serif" font-weight="400" font-style="italic">Khan</tspan><tspan fill="#60a5fa">.</tspan></text>
+  <text x="34" y="94" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">I build real-time markets terminals, AI agents &amp; commerce products.</text>
+
+  <!-- Stack Pills -->
+  <g transform="translate(34, 118)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">
+    <rect x="0" y="0" width="38" height="28" rx="6" fill="#3178c6"/>
+    <text x="19" y="18" text-anchor="middle" fill="#ffffff">TS</text>
+
+    <rect x="48" y="0" width="48" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="72" y="18" text-anchor="middle" fill="#f0f6fc">Next</text>
+
+    <rect x="106" y="0" width="48" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="130" y="18" text-anchor="middle" fill="#f0f6fc">Node</text>
+
+    <rect x="164" y="0" width="38" height="28" rx="6" fill="#3776ab"/>
+    <text x="183" y="18" text-anchor="middle" fill="#ffd43b">PY</text>
+
+    <rect x="212" y="0" width="54" height="28" rx="6" fill="#172554" stroke="#30363d"/>
+    <text x="239" y="18" text-anchor="middle" fill="#93c5fd">AI/ML</text>
+
+    <rect x="276" y="0" width="48" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="300" y="18" text-anchor="middle" fill="#f0f6fc">Web3</text>
+  </g>
+</svg>

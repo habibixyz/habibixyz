@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="575" viewBox="0 0 880 575" role="img" aria-label="Tanvir Khan - Shipped Products and GitHub Activity">
+  <defs>
+    <linearGradient id="areaFill-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.01"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="575" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Left Main Column: Shipped Output & Top Builds -->
+  <text x="34" y="42" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Contributions across 26 public repositories</text>
+  <text x="34" y="96" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.5">1,174</text>
+
+  <text x="205" y="76" fill="#4ade80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Consistent shipping</text>
+  <text x="205" y="94" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Past 365 days · 18-day best streak</text>
+
+  <!-- Cumulative Contribution Sparkline -->
+  <path d="M34,234 L79.9,231 L125.8,226.7 L171.7,221.6 L217.6,207 L263.5,194.6 L309.5,183.5 L355.4,175.5 L401.3,172.2 L447.2,167.7 L493.1,164.9 L539,156 L539,238 L34,238 Z" fill="url(#areaFill-dark)"/>
+  <path d="M34,234 L79.9,231 L125.8,226.7 L171.7,221.6 L217.6,207 L263.5,194.6 L309.5,183.5 L355.4,175.5 L401.3,172.2 L447.2,167.7 L493.1,164.9 L539,156" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="539" cy="156" r="4.5" fill="#60a5fa" stroke="#0d1117" stroke-width="2"/>
+
+  <text x="34" y="258" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Jan 26</text>
+  <text x="539" y="258" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Dec 26 · 1,174</text>
+
+  <line x1="34" y1="274" x2="539" y2="274" stroke="#21262d"/>
+
+  <!-- Table Header -->
+  <text x="34" y="298" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Shipped projects</text>
+  <text x="458" y="298" text-anchor="end" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Focus</text>
+  <text x="505" y="298" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Status</text>
+
+  
+    <g>
+      <rect x="34" y="310" width="24" height="24" rx="6" fill="#161b22" stroke="#30363d"/>
+      <circle cx="46" cy="322" r="4.5" fill="#60a5fa"/>
+      <text x="68" y="326" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">TRINITY9</text>
+      <text x="68" y="341" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">trinity9.online</text>
+      <path d="M240,328 L250.3,326.6 L260.7,325.2 L271,323.5 L281.3,321.3 L291.7,318.2 L302,314" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="458" y="327" text-anchor="end" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Markets &amp; Quant</text>
+      <rect x="478" y="314" width="54" height="20" rx="10" fill="#14532d"/>
+      <text x="505" y="328" text-anchor="middle" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">LIVE</text>
+    </g>
+    <g>
+      <rect x="34" y="356" width="24" height="24" rx="6" fill="#161b22" stroke="#30363d"/>
+      <circle cx="46" cy="368" r="4.5" fill="#60a5fa"/>
+      <text x="68" y="372" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Mirha &amp; Co</text>
+      <text x="68" y="387" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">mirhaandco.com</text>
+      <path d="M240,374 L250.3,372.6 L260.7,370.7 L271,368.9 L281.3,366.5 L291.7,363.3 L302,360" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="458" y="373" text-anchor="end" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">AI Wellness Store</text>
+      <rect x="478" y="360" width="54" height="20" rx="10" fill="#14532d"/>
+      <text x="505" y="374" text-anchor="middle" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">LIVE</text>
+    </g>
+    <g>
+      <rect x="34" y="402" width="24" height="24" rx="6" fill="#161b22" stroke="#30363d"/>
+      <circle cx="46" cy="414" r="4.5" fill="#60a5fa"/>
+      <text x="68" y="418" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Pact Protocol</text>
+      <text x="68" y="433" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">AI Agent Escrow</text>
+      <path d="M240,420 L250.3,417.7 L260.7,416.5 L271,413 L281.3,411.8 L291.7,408.9 L302,406" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="458" y="419" text-anchor="end" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">TypeScript · SLA</text>
+      <rect x="478" y="406" width="54" height="20" rx="10" fill="#172554"/>
+      <text x="505" y="420" text-anchor="middle" fill="#93c5fd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">OPEN</text>
+    </g>
+    <g>
+      <rect x="34" y="448" width="24" height="24" rx="6" fill="#161b22" stroke="#30363d"/>
+      <circle cx="46" cy="460" r="4.5" fill="#60a5fa"/>
+      <text x="68" y="464" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Solchat</text>
+      <text x="68" y="479" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">solchat.fun</text>
+      <path d="M240,466 L250.3,463.7 L260.7,460.8 L271,460.2 L281.3,456.7 L291.7,454.9 L302,452" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="458" y="465" text-anchor="end" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Solana · Realtime</text>
+      <rect x="478" y="452" width="54" height="20" rx="10" fill="#14532d"/>
+      <text x="505" y="466" text-anchor="middle" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">LIVE</text>
+    </g>
+    <g>
+      <rect x="34" y="494" width="24" height="24" rx="6" fill="#161b22" stroke="#30363d"/>
+      <circle cx="46" cy="506" r="4.5" fill="#60a5fa"/>
+      <text x="68" y="510" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">GoalRush</text>
+      <text x="68" y="525" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">goalrush.fun</text>
+      <path d="M240,512 L250.3,510.6 L260.7,507.1 L271,505.7 L281.3,503.6 L291.7,500.8 L302,498" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="458" y="511" text-anchor="end" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">X Layer · Web3</text>
+      <rect x="478" y="498" width="54" height="20" rx="10" fill="#14532d"/>
+      <text x="505" y="512" text-anchor="middle" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">LIVE</text>
+    </g>
+
+  <!-- Right Bento Card: Builder Metrics & Activity -->
+  <rect x="572" y="24" width="284" height="527" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+
+  <text x="594" y="54" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Builder Snapshot</text>
+  <text x="594" y="96" fill="#60a5fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="800">26</text>
+  <text x="594" y="115" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Public repos</text>
+
+  <text x="726" y="96" fill="#60a5fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="800">8+</text>
+  <text x="726" y="115" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Live domains</text>
+
+  <text x="594" y="138" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Founder @ Mirha &amp; Co · Mumbai</text>
+
+  <line x1="594" y1="158" x2="834" y2="158" stroke="#21262d"/>
+
+  <text x="594" y="182" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Core Strengths</text>
+  <text x="615" y="216" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800">8+ yr</text>
+  <text x="615" y="234" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Ops/Retail</text>
+
+  <text x="714" y="216" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800">AI</text>
+  <text x="714" y="234" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Agents/RAG</text>
+
+  <text x="804" y="216" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800">24/7</text>
+  <text x="804" y="234" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Telemetry</text>
+
+  <line x1="594" y1="254" x2="834" y2="254" stroke="#21262d"/>
+
+  <!-- Activity Breakdown -->
+  <text x="594" y="282" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">Public activity</text>
+  <text x="594" y="300" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Past 365 days</text>
+
+  <text x="594" y="332" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Contributions</text>
+  <text x="834" y="332" text-anchor="end" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">1,174</text>
+
+  <text x="594" y="360" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Best streak</text>
+  <text x="834" y="360" text-anchor="end" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">18 days</text>
+
+  <text x="594" y="388" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Current streak</text>
+  <text x="834" y="388" text-anchor="end" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">8 days</text>
+
+  <text x="594" y="416" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Primary languages</text>
+  <text x="834" y="416" text-anchor="end" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">TS · JS · HTML</text>
+
+  <line x1="594" y1="438" x2="834" y2="438" stroke="#21262d"/>
+
+  <text x="594" y="464" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Also shipped</text>
+  <text x="594" y="486" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">• vyrm.space (Absconded book)</text>
+  <text x="594" y="506" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">• barakah-ai-agent (Dubai AI)</text>
+  <text x="594" y="526" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">• One-Pixel-Bridge &amp; zec-whisper</text>
+</svg>
