@@ -9,18 +9,18 @@
   <rect width="880" height="365" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 
   <!-- Left: Contributions Velocity & Trajectory -->
-  <text x="34" y="42" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Contributions across 26 public repositories</text>
-  <text x="34" y="96" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.5">1,223</text>
+  <text x="34" y="42" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Contributions across 27 public repositories</text>
+  <text x="34" y="96" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.5">1,231</text>
 
   <text x="205" y="76" fill="#4ade80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Consistent shipping</text>
   <text x="205" y="94" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Past 365 days · 18-day best streak</text>
 
-  <path d="M34,252 L79,248.2 L124,242.8 L169,236.4 L214,218.1 L259,202.5 L304,188.6 L349,178.6 L394,174.4 L439,168.8 L484,165.3 L529,150 L529,256 L34,256 Z" fill="url(#areaFill-dark)"/>
-  <path d="M34,252 L79,248.2 L124,242.8 L169,236.4 L214,218.1 L259,202.5 L304,188.6 L349,178.6 L394,174.4 L439,168.8 L484,165.3 L529,150" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34,252 L79,248.3 L124,242.9 L169,236.5 L214,218.4 L259,202.9 L304,189 L349,179.1 L394,174.9 L439,169.3 L484,165.8 L529,150 L529,256 L34,256 Z" fill="url(#areaFill-dark)"/>
+  <path d="M34,252 L79,248.3 L124,242.9 L169,236.5 L214,218.4 L259,202.9 L304,189 L349,179.1 L394,174.9 L439,169.3 L484,165.8 L529,150" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="529" cy="150" r="4.5" fill="#60a5fa" stroke="#0d1117" stroke-width="2"/>
 
   <text x="34" y="276" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Jan 26</text>
-  <text x="529" y="276" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Dec 26 · 1,223</text>
+  <text x="529" y="276" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Dec 26 · 1,231</text>
 
   <line x1="34" y1="296" x2="529" y2="296" stroke="#21262d"/>
   <text x="34" y="324" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Also built &amp; open source</text>
@@ -30,7 +30,7 @@
   <rect x="562" y="22" width="294" height="321" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
 
   <text x="584" y="50" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Builder Snapshot</text>
-  <text x="584" y="88" fill="#60a5fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">26</text>
+  <text x="584" y="88" fill="#60a5fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">27</text>
   <text x="584" y="106" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Public repos</text>
 
   <text x="720" y="88" fill="#60a5fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">8+</text>
@@ -54,10 +54,10 @@
   <text x="584" y="229" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Public activity (365d)</text>
 
   <text x="584" y="256" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Contributions</text>
-  <text x="834" y="256" text-anchor="end" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">1,223</text>
+  <text x="834" y="256" text-anchor="end" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">1,231</text>
 
   <text x="584" y="280" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Commits</text>
-  <text x="834" y="280" text-anchor="end" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">1,197</text>
+  <text x="834" y="280" text-anchor="end" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">1,204</text>
 
   <text x="584" y="304" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Pull requests</text>
   <text x="834" y="304" text-anchor="end" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">0</text>
